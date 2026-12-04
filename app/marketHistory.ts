@@ -234,6 +234,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-11-26", value: 43.22 },
     { date: "2026-11-27", value: 42.95 },
     { date: "2026-11-30", value: 42.22 },
+    { date: "2026-12-01", value: 42.7 },
+    { date: "2026-12-02", value: 42.35 },
+    { date: "2026-12-03", value: 42.22 },
+    { date: "2026-12-04", value: 43 },
   ],
   wens: [
     { date: "2026-05-20", value: 14.39 },
@@ -368,6 +372,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-11-26", value: 17.01 },
     { date: "2026-11-27", value: 16.59 },
     { date: "2026-11-30", value: 16.46 },
+    { date: "2026-12-01", value: 16.49 },
+    { date: "2026-12-02", value: 16.49 },
+    { date: "2026-12-03", value: 16.45 },
+    { date: "2026-12-04", value: 16.75 },
   ],
   newhope: [
     { date: "2026-05-20", value: 8.22 },
@@ -502,6 +510,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-11-26", value: 6.63 },
     { date: "2026-11-27", value: 6.7 },
     { date: "2026-11-30", value: 6.75 },
+    { date: "2026-12-01", value: 6.68 },
+    { date: "2026-12-02", value: 6.77 },
+    { date: "2026-12-03", value: 6.76 },
+    { date: "2026-12-04", value: 6.74 },
   ],
   shennong: [
     { date: "2026-05-20", value: 28.91 },
@@ -636,6 +648,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-11-26", value: 31.27 },
     { date: "2026-11-27", value: 31.27 },
     { date: "2026-11-30", value: 31.7 },
+    { date: "2026-12-01", value: 31.76 },
+    { date: "2026-12-02", value: 31.84 },
+    { date: "2026-12-03", value: 32.16 },
+    { date: "2026-12-04", value: 31.96 },
   ],
   etf: [
     { date: "2026-05-20", value: 0.584 },
@@ -770,5 +786,9 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-11-26", value: 0.528 },
     { date: "2026-11-27", value: 0.533 },
     { date: "2026-11-30", value: 0.537 },
+    { date: "2026-12-01", value: 0.534 },
+    { date: "2026-12-02", value: 0.533 },
+    { date: "2026-12-03", value: 0.533 },
+    { date: "2026-12-04", value: 0.531 },
   ],
 };
