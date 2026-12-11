@@ -238,6 +238,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-02", value: 42.35 },
     { date: "2026-12-03", value: 42.22 },
     { date: "2026-12-04", value: 43 },
+    { date: "2026-12-07", value: 43.15 },
+    { date: "2026-12-08", value: 43.78 },
+    { date: "2026-12-09", value: 43.73 },
+    { date: "2026-12-10", value: 44.57 },
   ],
   wens: [
     { date: "2026-05-20", value: 14.39 },
@@ -376,6 +380,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-02", value: 16.49 },
     { date: "2026-12-03", value: 16.45 },
     { date: "2026-12-04", value: 16.75 },
+    { date: "2026-12-07", value: 17.06 },
+    { date: "2026-12-08", value: 17.08 },
+    { date: "2026-12-09", value: 17.15 },
+    { date: "2026-12-10", value: 17.42 },
   ],
   newhope: [
     { date: "2026-05-20", value: 8.22 },
@@ -514,6 +522,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-02", value: 6.77 },
     { date: "2026-12-03", value: 6.76 },
     { date: "2026-12-04", value: 6.74 },
+    { date: "2026-12-07", value: 6.8 },
+    { date: "2026-12-08", value: 6.92 },
+    { date: "2026-12-09", value: 6.83 },
+    { date: "2026-12-10", value: 6.91 },
   ],
   shennong: [
     { date: "2026-05-20", value: 28.91 },
@@ -652,6 +664,10 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-02", value: 31.84 },
     { date: "2026-12-03", value: 32.16 },
     { date: "2026-12-04", value: 31.96 },
+    { date: "2026-12-07", value: 32.87 },
+    { date: "2026-12-08", value: 33.78 },
+    { date: "2026-12-09", value: 33.33 },
+    { date: "2026-12-10", value: 34.03 },
   ],
   etf: [
     { date: "2026-05-20", value: 0.584 },
@@ -790,5 +806,9 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-02", value: 0.533 },
     { date: "2026-12-03", value: 0.533 },
     { date: "2026-12-04", value: 0.531 },
+    { date: "2026-12-07", value: 0.538 },
+    { date: "2026-12-08", value: 0.549 },
+    { date: "2026-12-09", value: 0.543 },
+    { date: "2026-12-10", value: 0.554 },
   ],
 };
