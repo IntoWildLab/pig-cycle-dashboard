@@ -247,6 +247,7 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-15", value: 43.9 },
     { date: "2026-12-16", value: 43.33 },
     { date: "2026-12-17", value: 43.21 },
+    { date: "2026-12-18", value: 42.3 },
   ],
   wens: [
     { date: "2026-05-20", value: 14.39 },
@@ -394,6 +395,7 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-15", value: 17.31 },
     { date: "2026-12-16", value: 17.01 },
     { date: "2026-12-17", value: 16.97 },
+    { date: "2026-12-18", value: 17.07 },
   ],
   newhope: [
     { date: "2026-05-20", value: 8.22 },
@@ -541,6 +543,7 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-15", value: 6.95 },
     { date: "2026-12-16", value: 6.81 },
     { date: "2026-12-17", value: 6.78 },
+    { date: "2026-12-18", value: 6.72 },
   ],
   shennong: [
     { date: "2026-05-20", value: 28.91 },
@@ -688,6 +691,7 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-15", value: 34.13 },
     { date: "2026-12-16", value: 33.5 },
     { date: "2026-12-17", value: 33.64 },
+    { date: "2026-12-18", value: 33.11 },
   ],
   etf: [
     { date: "2026-05-20", value: 0.584 },
@@ -835,5 +839,6 @@ export const historyById: Record<string, HistoryPoint[]> = {
     { date: "2026-12-15", value: 0.555 },
     { date: "2026-12-16", value: 0.545 },
     { date: "2026-12-17", value: 0.545 },
+    { date: "2026-12-18", value: 0.544 },
   ],
 };
